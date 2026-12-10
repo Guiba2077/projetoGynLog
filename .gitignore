@@ -1,0 +1,12 @@
+# Arquivos de build (Java / NetBeans Ant)
+build/
+dist/
+out/
+*.class
+**/nbproject/private/
+nbbuild/
+nbdist/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
